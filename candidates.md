@@ -9,4 +9,6 @@
 7. My Wi-Fi drops at exactly 99 percent of every download, so I know it is not broken, it is personal. (7)
 8. My Wi-Fi has five bars in the bathroom and none at my desk, so the router clearly believes all my work should be done sitting down. (8.5)
 
+Final wording tightened to: My Wi-Fi has five bars in the bathroom and none at my desk, so my router clearly believes all real work gets done sitting down.
+
 Chosen: 8 (specific, recognisable, unexpected turn, one breath).

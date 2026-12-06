@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "My Wi-Fi has five bars in the bathroom and none at my desk, so the router clearly believes all my work should be done sitting down.";
+  "My Wi-Fi has five bars in the bathroom and none at my desk, so my router clearly believes all real work gets done sitting down.";
 
 // The gate: UTF-8 text of 1 to 180 characters, not only white space.
 const chars = [...line].length;
